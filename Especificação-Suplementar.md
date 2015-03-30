@@ -1,4 +1,11 @@
 # Sumário
+[Finalidade](https://github.com/fanig01/sendMsg/wiki/Especifica%C3%A7%C3%A3o-Suplementar#1finalidade)
+
+[Escopo](https://github.com/fanig01/sendMsg/wiki/Especifica%C3%A7%C3%A3o-Suplementar#2escopo)
+
+[Funcionalidades](https://github.com/fanig01/sendMsg/wiki/Especifica%C3%A7%C3%A3o-Suplementar#3funcionalidades)
+
+[Requisitos de software não funcionais](https://github.com/fanig01/sendMsg/wiki/Especifica%C3%A7%C3%A3o-Suplementar#4requisitos-de-software-n%C3%A3o-funcionais)
 
 
 ###  1.Finalidade
