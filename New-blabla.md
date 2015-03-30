@@ -1,3 +1,0 @@
-# Qualquer coisa
-
-vamos nesta
