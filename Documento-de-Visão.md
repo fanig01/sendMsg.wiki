@@ -1,5 +1,3 @@
-# Documento de Visão
-
 ## Sumário
 
 
